@@ -1,42 +1,42 @@
 {
-  "fetchedAt": "2026-11-27T10:15:51.096Z",
+  "fetchedAt": "2026-11-30T01:15:29.431Z",
   "source": "yahoo",
   "indices": [
     {
       "key": "NDX",
       "symbol": "^NDX",
       "name": "纳斯达克100",
-      "close": 26046.9,
-      "closeDate": "2026-11-25",
+      "close": 26726.39,
+      "closeDate": "2026-11-27",
       "ath": 31361.37,
       "athDate": "2026-10-06",
-      "drawdownPct": -16.95
+      "drawdownPct": -14.78
     },
     {
       "key": "SPX",
       "symbol": "^GSPC",
       "name": "标普500",
-      "close": 7182.78,
-      "closeDate": "2026-11-25",
+      "close": 7297.49,
+      "closeDate": "2026-11-27",
       "ath": 7844.52,
       "athDate": "2026-10-06",
-      "drawdownPct": -8.44
+      "drawdownPct": -6.97
     },
     {
       "key": "SMH",
       "symbol": "SMH",
       "name": "SMH 半导体",
-      "close": 422.46,
-      "closeDate": "2026-11-25",
+      "close": 440.06,
+      "closeDate": "2026-11-27",
       "ath": 671.83,
       "athDate": "2026-06-22",
-      "drawdownPct": -37.12
+      "drawdownPct": -34.5
     }
   ],
   "vix": {
     "symbol": "^VIX",
     "name": "恐慌指数",
-    "close": 24.91,
+    "close": 23.81,
     "closeDate": "2026-11-27"
   }
 }
