@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-03T04:15:32.376Z",
+  "fetchedAt": "2026-12-03T06:15:31.857Z",
   "source": "yahoo",
   "indices": [
     {
       "key": "NDX",
       "symbol": "^NDX",
       "name": "纳斯达克100",
-      "close": 27367.55,
+      "close": 27367.56,
       "closeDate": "2026-12-02",
       "ath": 31361.37,
       "athDate": "2026-10-06",
