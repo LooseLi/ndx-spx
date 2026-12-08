@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T06:15:48.604Z",
+  "fetchedAt": "2026-12-08T10:15:49.420Z",
   "okCount": 82,
   "failed": [],
   "funds": [
@@ -221,7 +221,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": 0.36,
+      "yield1y": -1.68,
       "scale": 326139190.09
     },
     {
@@ -238,7 +238,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": 0.05,
+      "yield1y": -1.98,
       "scale": 164032930.92
     },
     {
@@ -255,7 +255,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": 6.33,
+      "yield1y": 4.24,
       "scale": 326139190.09
     },
     {
@@ -374,7 +374,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": 0.83,
+      "yield1y": -1.13,
       "scale": 1989483877.97
     },
     {
@@ -391,7 +391,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": 0.58,
+      "yield1y": -1.38,
       "scale": 1538658743.47
     },
     {
@@ -408,7 +408,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": 6.38,
+      "yield1y": 4.31,
       "scale": 1989483877.97
     },
     {
@@ -425,7 +425,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": 6.11,
+      "yield1y": 4.02,
       "scale": 1538658743.47
     },
     {
@@ -646,7 +646,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": -0.35,
+      "yield1y": -2.3,
       "scale": 812217453.13
     },
     {
@@ -663,7 +663,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": -0.6,
+      "yield1y": -2.53,
       "scale": 602606125.03
     },
     {
@@ -799,7 +799,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": 0.71,
+      "yield1y": -1.24,
       "scale": 23779871.33
     },
     {
@@ -833,7 +833,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "NDX100",
       "indexName": "纳斯达克100指数",
-      "yield1y": -0.45,
+      "yield1y": -2.39,
       "scale": 61819924.91
     },
     {
@@ -1003,7 +1003,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "SPX",
       "indexName": "标准普尔500指数",
-      "yield1y": 0.96,
+      "yield1y": -0.25,
       "scale": 1243166238.67
     },
     {
@@ -1122,7 +1122,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "SPX",
       "indexName": "标准普尔500指数",
-      "yield1y": 6.88,
+      "yield1y": 5.59,
       "scale": 6347591513.01
     },
     {
@@ -1139,7 +1139,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "SPX",
       "indexName": "标准普尔500指数",
-      "yield1y": 6.51,
+      "yield1y": 5.21,
       "scale": 1243166238.67
     },
     {
@@ -1258,7 +1258,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "SPX",
       "indexName": "标准普尔500指数",
-      "yield1y": 1.53,
+      "yield1y": 0.29,
       "scale": 327121306.82
     },
     {
@@ -1275,7 +1275,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "SPX",
       "indexName": "标准普尔500指数",
-      "yield1y": 1.22,
+      "yield1y": -0.02,
       "scale": 165072898.61
     },
     {
@@ -1292,7 +1292,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "SPX",
       "indexName": "标准普尔500指数",
-      "yield1y": 7.55,
+      "yield1y": 6.34,
       "scale": 327121306.82
     },
     {
@@ -1309,7 +1309,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "SPX",
       "indexName": "标准普尔500指数",
-      "yield1y": 1.3,
+      "yield1y": 0.09,
       "scale": 2442507236.27
     },
     {
@@ -1360,7 +1360,7 @@
       "redeemStatus": "开放赎回",
       "indexCode": "SPX",
       "indexName": "标准普尔500指数",
-      "yield1y": 1.31,
+      "yield1y": 0.1,
       "scale": 6347591513.01
     },
     {
