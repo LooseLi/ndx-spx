@@ -1,5 +1,22 @@
 [
   {
+    "at": "2026-12-14T01:16:04.964Z",
+    "changes": [
+      {
+        "kind": "reopened",
+        "code": "160213",
+        "name": "国泰纳斯达克100指数",
+        "company": "国泰基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 10,
+        "fromState": "suspended",
+        "toState": "limited"
+      }
+    ]
+  },
+  {
     "at": "2026-12-04T10:15:39.732Z",
     "changes": [
       {
