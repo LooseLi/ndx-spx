@@ -1,11 +1,25 @@
 {
-  "fetchedAt": "2026-12-15T01:16:18.730Z",
-  "okCount": 80,
-  "failed": [
-    "000055",
-    "003722"
-  ],
+  "fetchedAt": "2026-12-15T04:16:11.109Z",
+  "okCount": 82,
+  "failed": [],
   "funds": [
+    {
+      "code": "000055",
+      "name": "广发纳斯达克100ETF联接美元(QDII)A",
+      "company": "广发基金",
+      "index": "NDX",
+      "currency": "USD_WIRE",
+      "shareClass": "A",
+      "state": "suspended",
+      "stateText": "暂停申购",
+      "stateNote": null,
+      "limit": 0,
+      "redeemStatus": "开放赎回",
+      "indexCode": "NDX100",
+      "indexName": "纳斯达克100指数",
+      "yield1y": 1.13,
+      "scale": 12281448598.37
+    },
     {
       "code": "000834",
       "name": "大成纳斯达克100ETF联接(QDII)A",
@@ -22,6 +36,23 @@
       "indexName": "纳斯达克100指数",
       "yield1y": -5.07,
       "scale": 4958120057.2
+    },
+    {
+      "code": "003722",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(美元现汇)",
+      "company": "易方达基金",
+      "index": "NDX",
+      "currency": "USD_WIRE",
+      "shareClass": "A",
+      "state": "suspended",
+      "stateText": "暂停申购",
+      "stateNote": null,
+      "limit": 0,
+      "redeemStatus": "开放赎回",
+      "indexCode": "NDX100",
+      "indexName": "纳斯达克100指数",
+      "yield1y": 3.36,
+      "scale": 1741351164.38
     },
     {
       "code": "006479",
@@ -1365,40 +1396,6 @@
       "indexName": "标准普尔500指数",
       "yield1y": -2.36,
       "scale": 1525966041.52
-    },
-    {
-      "code": "000055",
-      "name": "广发纳斯达克100ETF联接美元(QDII)A",
-      "company": "广发基金",
-      "index": "NDX",
-      "currency": "USD_WIRE",
-      "shareClass": "A",
-      "state": "suspended",
-      "stateText": "暂停申购",
-      "stateNote": null,
-      "limit": 0,
-      "redeemStatus": "开放赎回",
-      "indexCode": "NDX100",
-      "indexName": "纳斯达克100指数",
-      "yield1y": -0.48,
-      "scale": 12281448598.37
-    },
-    {
-      "code": "003722",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(美元现汇)",
-      "company": "易方达基金",
-      "index": "NDX",
-      "currency": "USD_WIRE",
-      "shareClass": "A",
-      "state": "suspended",
-      "stateText": "暂停申购",
-      "stateNote": null,
-      "limit": 0,
-      "redeemStatus": "开放赎回",
-      "indexCode": "NDX100",
-      "indexName": "纳斯达克100指数",
-      "yield1y": 3.36,
-      "scale": 1741351164.38
     }
   ]
 }
