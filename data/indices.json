@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T06:16:13.489Z",
+  "fetchedAt": "2026-12-17T10:16:08.177Z",
   "source": "yahoo",
   "indices": [
     {
@@ -36,7 +36,7 @@
   "vix": {
     "symbol": "^VIX",
     "name": "恐慌指数",
-    "close": 23.77,
-    "closeDate": "2026-12-16"
+    "close": 21.88,
+    "closeDate": "2026-12-17"
   }
 }
