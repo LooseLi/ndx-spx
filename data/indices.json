@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-17T10:16:08.177Z",
+  "fetchedAt": "2026-12-18T01:16:08.392Z",
   "source": "yahoo",
   "indices": [
     {
       "key": "NDX",
       "symbol": "^NDX",
       "name": "纳斯达克100",
-      "close": 26252.68,
-      "closeDate": "2026-12-16",
+      "close": 27406.29,
+      "closeDate": "2026-12-17",
       "ath": 31361.37,
       "athDate": "2026-10-06",
-      "drawdownPct": -16.29
+      "drawdownPct": -12.61
     },
     {
       "key": "SPX",
       "symbol": "^GSPC",
       "name": "标普500",
-      "close": 6974.08,
-      "closeDate": "2026-12-16",
+      "close": 7196.6,
+      "closeDate": "2026-12-17",
       "ath": 7844.52,
       "athDate": "2026-10-06",
-      "drawdownPct": -11.1
+      "drawdownPct": -8.26
     },
     {
       "key": "SMH",
@@ -36,7 +36,7 @@
   "vix": {
     "symbol": "^VIX",
     "name": "恐慌指数",
-    "close": 21.88,
+    "close": 20.38,
     "closeDate": "2026-12-17"
   }
 }
