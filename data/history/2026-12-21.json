@@ -1,7 +1,9 @@
 {
-  "fetchedAt": "2026-12-21T04:15:47.631Z",
-  "okCount": 82,
-  "failed": [],
+  "fetchedAt": "2026-12-21T06:15:36.958Z",
+  "okCount": 81,
+  "failed": [
+    "012751"
+  ],
   "funds": [
     {
       "code": "000055",
@@ -104,23 +106,6 @@
       "indexName": "纳斯达克100指数",
       "yield1y": 2.74,
       "scale": 1114753479.66
-    },
-    {
-      "code": "012751",
-      "name": "建信纳斯达克100指数(QDII)A美元现汇",
-      "company": "建信基金",
-      "index": "NDX",
-      "currency": "USD_WIRE",
-      "shareClass": "A",
-      "state": "direct_only",
-      "stateText": "限大额",
-      "stateNote": "仅建信基金 App 直销可买，代销接口不披露额度，需打开 App 查看",
-      "limit": null,
-      "redeemStatus": "开放赎回",
-      "indexCode": "NDX100",
-      "indexName": "纳斯达克100指数",
-      "yield1y": 10.31,
-      "scale": 4374353271.19
     },
     {
       "code": "012752",
@@ -1396,6 +1381,23 @@
       "indexName": "标准普尔500指数",
       "yield1y": 2.02,
       "scale": 1525966041.52
+    },
+    {
+      "code": "012751",
+      "name": "建信纳斯达克100指数(QDII)A美元现汇",
+      "company": "建信基金",
+      "index": "NDX",
+      "currency": "USD_WIRE",
+      "shareClass": "A",
+      "state": "direct_only",
+      "stateText": "限大额",
+      "stateNote": "仅建信基金 App 直销可买，代销接口不披露额度，需打开 App 查看",
+      "limit": null,
+      "redeemStatus": "开放赎回",
+      "indexCode": "NDX100",
+      "indexName": "纳斯达克100指数",
+      "yield1y": 10.31,
+      "scale": 4374353271.19
     }
   ]
 }
