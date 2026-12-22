@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T01:15:34.051Z",
+  "fetchedAt": "2026-12-22T04:15:40.995Z",
   "source": "yahoo",
   "indices": [
     {
@@ -26,11 +26,11 @@
       "key": "SMH",
       "symbol": "SMH",
       "name": "SMH 半导体",
-      "close": 470.61,
-      "closeDate": "2026-12-18",
+      "close": 465.93,
+      "closeDate": "2026-12-21",
       "ath": 671.83,
       "athDate": "2026-06-22",
-      "drawdownPct": -29.95
+      "drawdownPct": -30.65
     }
   ],
   "vix": {
