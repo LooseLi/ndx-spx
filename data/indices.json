@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T01:15:38.621Z",
+  "fetchedAt": "2026-12-23T04:15:32.345Z",
   "source": "yahoo",
   "indices": [
     {
@@ -16,11 +16,11 @@
       "key": "SPX",
       "symbol": "^GSPC",
       "name": "标普500",
-      "close": 7318.07,
-      "closeDate": "2026-12-22",
+      "close": 7349.16,
+      "closeDate": "2026-12-21",
       "ath": 7844.52,
       "athDate": "2026-10-06",
-      "drawdownPct": -6.71
+      "drawdownPct": -6.31
     },
     {
       "key": "SMH",
