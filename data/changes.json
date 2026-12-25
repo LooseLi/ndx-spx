@@ -1,5 +1,202 @@
 [
   {
+    "at": "2026-12-25T10:16:21.328Z",
+    "changes": [
+      {
+        "kind": "reopened",
+        "code": "008401",
+        "name": "大成标普500等权重指数(QDII)C人民币",
+        "company": "大成基金",
+        "index": "SPX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 50,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "096001",
+        "name": "大成标普500等权重指数(QDII)A人民币",
+        "company": "大成基金",
+        "index": "SPX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 50,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "012752",
+        "name": "建信纳斯达克100指数(QDII)C人民币",
+        "company": "建信基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 10,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "016452",
+        "name": "南方纳斯达克100指数发起(QDII)A",
+        "company": "南方基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 10,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "016453",
+        "name": "南方纳斯达克100指数发起(QDII)C",
+        "company": "南方基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 10,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "019737",
+        "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
+        "company": "宝盈基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 10,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "160213",
+        "name": "国泰纳斯达克100指数",
+        "company": "国泰基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 10,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "000834",
+        "name": "大成纳斯达克100ETF联接(QDII)A",
+        "company": "大成基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "006479",
+        "name": "广发纳指100ETF联接人民币(QDII)C",
+        "company": "广发基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "008971",
+        "name": "大成纳斯达克100ETF联接(QDII)C",
+        "company": "大成基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "019441",
+        "name": "万家纳斯达克100指数发起式(QDII)A",
+        "company": "万家基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "019442",
+        "name": "万家纳斯达克100指数发起式(QDII)C",
+        "company": "万家基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "019524",
+        "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
+        "company": "华泰柏瑞基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "019525",
+        "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)C",
+        "company": "华泰柏瑞基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "022664",
+        "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)I",
+        "company": "华泰柏瑞基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      },
+      {
+        "kind": "reopened",
+        "code": "270042",
+        "name": "广发纳指100ETF联接人民币(QDII)A",
+        "company": "广发基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 0,
+        "toLimit": 5,
+        "fromState": "suspended",
+        "toState": "limited"
+      }
+    ]
+  },
+  {
     "at": "2026-12-25T06:16:13.567Z",
     "changes": [
       {
