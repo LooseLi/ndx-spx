@@ -1,5 +1,58 @@
 [
   {
+    "at": "2026-12-25T06:16:13.567Z",
+    "changes": [
+      {
+        "kind": "suspended",
+        "code": "000834",
+        "name": "大成纳斯达克100ETF联接(QDII)A",
+        "company": "大成基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 5,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      },
+      {
+        "kind": "suspended",
+        "code": "006479",
+        "name": "广发纳指100ETF联接人民币(QDII)C",
+        "company": "广发基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 5,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      },
+      {
+        "kind": "suspended",
+        "code": "016453",
+        "name": "南方纳斯达克100指数发起(QDII)C",
+        "company": "南方基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 10,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      },
+      {
+        "kind": "suspended",
+        "code": "019737",
+        "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
+        "company": "宝盈基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 10,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      }
+    ]
+  },
+  {
     "at": "2026-12-25T04:16:12.014Z",
     "changes": [
       {
