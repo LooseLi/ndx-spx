@@ -1,5 +1,106 @@
 [
   {
+    "at": "2026-12-30T10:15:50.960Z",
+    "changes": [
+      {
+        "kind": "limit_down",
+        "code": "016452",
+        "name": "南方纳斯达克100指数发起(QDII)A",
+        "company": "南方基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 10,
+        "toLimit": 2,
+        "fromState": "limited",
+        "toState": "limited"
+      },
+      {
+        "kind": "limit_down",
+        "code": "016453",
+        "name": "南方纳斯达克100指数发起(QDII)C",
+        "company": "南方基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 10,
+        "toLimit": 2,
+        "fromState": "limited",
+        "toState": "limited"
+      },
+      {
+        "kind": "suspended",
+        "code": "012752",
+        "name": "国投瑞银白银期货(LOF)A",
+        "company": "国投瑞银基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 10,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      },
+      {
+        "kind": "suspended",
+        "code": "019525",
+        "name": "国投瑞银白银期货(LOF)A",
+        "company": "国投瑞银基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 5,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      },
+      {
+        "kind": "suspended",
+        "code": "019736",
+        "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
+        "company": "宝盈基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 10,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      },
+      {
+        "kind": "suspended",
+        "code": "019737",
+        "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
+        "company": "宝盈基金",
+        "index": "NDX",
+        "currency": "CNY",
+        "fromLimit": 10,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      },
+      {
+        "kind": "suspended",
+        "code": "008401",
+        "name": "国投瑞银白银期货(LOF)A",
+        "company": "国投瑞银基金",
+        "index": "SPX",
+        "currency": "CNY",
+        "fromLimit": 50,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      },
+      {
+        "kind": "suspended",
+        "code": "096001",
+        "name": "国投瑞银白银期货(LOF)A",
+        "company": "国投瑞银基金",
+        "index": "SPX",
+        "currency": "CNY",
+        "fromLimit": 50,
+        "toLimit": 0,
+        "fromState": "limited",
+        "toState": "suspended"
+      }
+    ]
+  },
+  {
     "at": "2026-12-28T01:16:08.855Z",
     "changes": [
       {
